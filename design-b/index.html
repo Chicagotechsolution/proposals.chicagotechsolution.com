@@ -9,6 +9,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Outfit:wght@300;400;500&display=swap');
 body{margin:0;font-family:'Outfit',sans-serif;background:#17141C;color:#F2EDF7}
 a{color:#F2EDF7;text-decoration:none}a:hover{color:#B48CE0}
+
+@media (max-width: 768px) {
+  [style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
+  h1 { font-size: 38px !important; line-height: 1.15 !important; }
+  h2 { font-size: 28px !important; }
+  body { overflow-x: hidden; }
+  img { max-width: 100%; }
+}
+@media (min-width: 480px) and (max-width: 768px) {
+  [style*="repeat(4,minmax(0,1fr))"] { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+}
 </style>
 </head>
 <body>
